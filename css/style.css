@@ -1,0 +1,236 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+:root {
+  --main-color: #1a1a1a;
+  --second-color: rgb(247, 247, 247);
+}
+.w {
+  width: 350px;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--main-color);
+}
+.clr {
+  background-color: #1a1a1a;
+}
+.clr1 {
+  background-color: rgb(91, 91, 91);
+}
+#home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(../imges/bg.jpg);
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.d-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-link {
+  color: var(--main-color);
+  font-size: 1.1rem;
+  margin: 5px;
+  font-weight: 500;
+}
+.nav-item .nav-link.active {
+  border-bottom: solid 5px rgb(28, 28, 28);
+}
+.nav-item .nav-link:hover {
+  color: unset;
+}
+.icon1 span {
+  cursor: pointer;
+  padding: 5px;
+}
+.progress-bar {
+  background-color: rgb(28, 28, 28);
+}
+.progress {
+  height: 40px;
+  background-color: #eee;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  background-color: var(--main-color);
+  color: white;
+  font-weight: bold;
+  padding-left: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between !important;
+  padding-right: 10px;
+}
+.inner img {
+  padding-left: 50px;
+}
+.dot {
+  content: "";
+  width: 80%;
+  height: 90%;
+  background-image: url(../imges/dots.png);
+  position: absolute;
+  z-index: -1;
+  bottom: -5%;
+}
+.one,
+.two {
+  transition: all 0.5s;
+}
+.one:hover {
+  background-color: white;
+  color: #1a1a1a !important;
+}
+.two:hover {
+  background-color: var(--main-color);
+  color: white !important;
+}
+#Services {
+  background-color: var(--second-color);
+}
+
+.dot1 {
+  position: absolute;
+  background-image: url(../imges/dots.png);
+  height: 30%;
+  width: 15%;
+  bottom: -20%;
+  left: 50%;
+  transform: translatex(-50%);
+}
+#Services span {
+  background-color: var(--second-color);
+  border: transparent !important;
+  transition: all 1s;
+}
+#Services .cardhov:hover {
+  span {
+    background-color: #1a1a1a;
+    color: white;
+  }
+}
+.overlay {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  opacity: 0;
+  transform: translateY(10px);
+  background: rgba(255, 255, 255, 0.95);
+  transition: 1s;
+}
+.overlay1 {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 50px;
+  opacity: 0;
+  height: 75%;
+  background: rgba(255, 255, 255, 0.95);
+  transition: 1s;
+}
+.infing {
+  transition: all 1s;
+}
+.hovee:hover {
+  .infing {
+    transform: scale(1.1);
+  }
+  .overlay1 {
+    opacity: 1;
+    transform: rotateY(180deg);
+  }
+  .overlay1 .icons {
+    transform: rotateY(180deg) !important;
+  }
+}
+
+.overlay:hover {
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+.icons span {
+  border: solid 1px transparent;
+  background-color: var(--main-color);
+  color: #eee;
+  padding: 5px;
+  border-radius: 50%;
+}
+.icons span:hover {
+  background-color: white;
+  color: var(--main-color);
+}
+#Works .nav-link {
+  color: var(--main-color);
+  border: unset;
+  background-color: unset;
+  font-weight: bold;
+}
+#Works .nav-link.active {
+  border-bottom: solid 5px var(--main-color);
+}
+.nav {
+  --bs-nav-link-padding-x: 10px;
+}
+#Testimonials {
+  background-color: #eee;
+}
+.carousel-indicators [data-bs-target] {
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+}
+
+.contact-card span {
+  width: 65px;
+  height: 65px;
+  background-color: #f4f4f4;
+  transition: all 0.5s;
+}
+.contact-card:hover span {
+  background-color: black;
+  color: white;
+}
+.form-group {
+  input,
+  textarea {
+    background-color: #f4f4f4;
+    border: 0;
+    padding-block: 8px;
+  }
+}
+textarea {
+  height: 160px;
+  max-height: 160px;
+}
+.form-control:focus {
+  box-shadow: unset;
+}
+button {
+  padding: 10px 40px;
+}
+button:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid;
+}
+
+footer {
+  background-color: var(--main-color);
+  color: rgb(91, 91, 91);
+}
